@@ -1,0 +1,34 @@
+{
+  "name": "planner-dashboard",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n server,web -c cyan,magenta --restart-tries 10 --restart-after 1000 \"npm --prefix server run dev\" \"vite\"",
+    "dev:web": "vite",
+    "dev:server": "npm --prefix server run dev",
+    "build": "tsc && vite build && npm --prefix server run build",
+    "build:web": "tsc && vite build",
+    "build:server": "npm --prefix server run build",
+    "preview": "vite preview",
+    "install:all": "npm install && npm --prefix server install",
+    "mcp:stdio": "npm --prefix server run mcp:stdio",
+    "rotate-token": "npm --prefix server run rotate-token",
+    "parity-check": "npm --prefix server run parity-check --",
+    "cloud:bootstrap": "npm --prefix server run cloud:bootstrap"
+  },
+  "devDependencies": {
+    "@types/gapi": "^0.0.47",
+    "autoprefixer": "^10.5.0",
+    "concurrently": "^9.1.0",
+    "postcss": "^8.5.10",
+    "supabase": "^2.98.2",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.9"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.3",
+    "chrono-node": "^2.9.0"
+  }
+}

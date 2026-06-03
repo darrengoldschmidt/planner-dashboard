@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#212121" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <title>Privacy Policy · Planner Dashboard</title>
+    <meta name="description" content="How Planner Dashboard handles your data, including data accessed via Google APIs (Gmail, Calendar, Contacts)." />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f7fb;
+        --fg: #0d0d0d;
+        --muted: rgba(13, 13, 13, 0.62);
+        --border: rgba(13, 13, 13, 0.08);
+        --card: #ffffff;
+        --accent: #10a37f;
+        --link: #0c7d61;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #212121;
+          --fg: #ececec;
+          --muted: rgba(236, 236, 236, 0.6);
+          --border: rgba(236, 236, 236, 0.1);
+          --card: #2a2a2a;
+          --link: #4cd6b1;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; }
+      body {
+        background: var(--bg);
+        color: var(--fg);
+        font-family: Inter, 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 5rem;
+      }
+      header { margin-bottom: 2.5rem; }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        text-decoration: none;
+        color: var(--fg);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .brand-dot {
+        width: 9px; height: 9px; border-radius: 999px;
+        background: var(--accent);
+        display: inline-block;
+      }
+      h1 {
+        font-size: 1.95rem;
+        letter-spacing: -0.02em;
+        margin: 1.5rem 0 0.4rem;
+      }
+      .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 0; }
+      h2 {
+        font-size: 1.18rem;
+        letter-spacing: -0.01em;
+        margin: 2.2rem 0 0.6rem;
+      }
+      p, ul { font-size: 0.97rem; }
+      ul { padding-left: 1.25rem; }
+      li { margin: 0.25rem 0; }
+      a { color: var(--link); }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 1rem 1.15rem;
+        margin: 1.1rem 0;
+        font-size: 0.93rem;
+      }
+      .card strong { display: block; margin-bottom: 0.35rem; }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.85rem;
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      footer a { color: var(--muted); text-decoration: none; }
+      footer a:hover { color: var(--fg); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/"><span class="brand-dot" aria-hidden="true"></span>Planner Dashboard</a>
+        <h1>Privacy Policy</h1>
+        <p class="sub">Last updated: May 11, 2026</p>
+      </header>
+
+      <p>
+        Planner Dashboard ("the app") is a personal productivity tool that helps you organize tasks,
+        projects, follow-ups, and email. This policy explains what data the app collects, how it's
+        used, and your choices.
+      </p>
+
+      <h2>Who runs it</h2>
+      <p>
+        Planner Dashboard is operated by Darren Goldschmidt as an individual. Questions about this
+        policy or your data:
+        <a href="mailto:darrengoldschmidt@gmail.com">darrengoldschmidt@gmail.com</a>.
+      </p>
+
+      <h2>What the app collects</h2>
+      <ul>
+        <li>
+          <strong>Account info</strong> — your email address and display name, when you sign in
+          (with email/password or "Sign in with Google").
+        </li>
+        <li>
+          <strong>Planner content</strong> — tasks, projects, notes, board cards, and settings you
+          create inside the app.
+        </li>
+        <li>
+          <strong>Data accessed via Google APIs</strong> (only if you connect a Google account):
+          Gmail messages and labels, Calendar events, and Contacts. Details below.
+        </li>
+      </ul>
+
+      <h2>How Google API data is used</h2>
+      <p>
+        When you choose to connect Google, the app requests access to specific scopes so you can use
+        these features inside the planner:
+      </p>
+      <ul>
+        <li>
+          <strong>Gmail (read &amp; modify)</strong> — to read messages you triage into the planner,
+          and to add/remove labels you assign from the planner UI.
+        </li>
+        <li>
+          <strong>Calendar (events) &amp; calendar list (read)</strong> — to show your events on the
+          Calendar tab and create/edit events from inside the planner.
+        </li>
+        <li>
+          <strong>Contacts (read-only)</strong> — to autosuggest guests when you add attendees to an
+          event.
+        </li>
+      </ul>
+
+      <div class="card">
+        <strong>Google API Services User Data Policy — Limited Use</strong>
+        Planner Dashboard's use and transfer of information received from Google APIs to any other
+        app will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use" rel="noopener" target="_blank">Google API Services User Data Policy</a>,
+        including the Limited Use requirements. Specifically: data obtained through Google APIs is
+        used <em>only</em> to provide the user-facing features described above; it is never sold,
+        used for advertising, used to train AI/ML models, or shared with third parties except as
+        required to run the service (see "Service providers" below).
+      </div>
+
+      <h2>Where data is stored</h2>
+      <ul>
+        <li>
+          <strong>Your planner content and account</strong> are stored in a Supabase Postgres
+          database with row-level security, so only your account can read or write your rows.
+        </li>
+        <li>
+          <strong>Google OAuth tokens</strong> are stored on the planner's Node server (hosted on
+          Fly.io) and are used solely to make API calls on your behalf.
+        </li>
+        <li>
+          <strong>Gmail and Calendar data are not copied into our database.</strong> They are read
+          on-demand from Google's APIs each time you use a related feature. The only Google-derived
+          values we persist are the minimum needed to make features work (e.g. message IDs you've
+          triaged, or refresh tokens).
+        </li>
+      </ul>
+
+      <h2>Service providers</h2>
+      <p>The app uses these infrastructure providers, each bound by their own terms:</p>
+      <ul>
+        <li><strong>Supabase</strong> — database &amp; authentication.</li>
+        <li><strong>Vercel</strong> — frontend hosting.</li>
+        <li><strong>Fly.io</strong> — server hosting (Google API broker).</li>
+        <li><strong>Resend</strong> — outbound email (feedback &amp; support handoff).</li>
+        <li><strong>Anthropic</strong> — powers the in-app coach and support assistant. Only the
+          content you send to those features is shared, and it is governed by Anthropic's API terms.
+          Anthropic does not train on Claude API traffic by default.</li>
+        <li><strong>Stripe</strong> — billing, if you subscribe to a paid tier.</li>
+      </ul>
+      <p>No advertising networks, analytics trackers, or data brokers receive your data.</p>
+
+      <h2>Your choices &amp; deletion</h2>
+      <ul>
+        <li>
+          <strong>Disconnect Google</strong> at any time from the in-app Calendar or Settings tab.
+          This revokes the stored tokens. You can also revoke access from your
+          <a href="https://myaccount.google.com/permissions" rel="noopener" target="_blank">Google account permissions page</a>.
+        </li>
+        <li>
+          <strong>Delete your account and all data</strong> — email
+          <a href="mailto:darrengoldschmidt@gmail.com">darrengoldschmidt@gmail.com</a> and your
+          account row plus all dependent data (tasks, boards, tokens) will be permanently deleted
+          within 30 days.
+        </li>
+        <li>
+          <strong>Export</strong> — Settings &gt; Data lets you download a full JSON snapshot at
+          any time.
+        </li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>The app is not intended for users under 13 and does not knowingly collect data from them.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>
+        If material changes are made, the "Last updated" date at the top will move and connected
+        users will be notified by email before the change takes effect.
+      </p>
+
+      <footer>
+        <a href="/">← Back to the app</a>
+        <a href="/terms">Terms of Service</a>
+      </footer>
+    </div>
+  </body>
+</html>

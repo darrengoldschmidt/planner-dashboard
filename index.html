@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#212121" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      onload="this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      />
+    </noscript>
+    <title>Planner Dashboard</title>
+    <script>
+      // Apply the user's cached theme before first paint to avoid a
+      // dark-then-light flash while /api/settings is in flight.
+      try {
+        var t = localStorage.getItem('plannerTheme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+        document.addEventListener('DOMContentLoaded', function () {
+          if (t === 'light' || t === 'dark') document.body.dataset.theme = t;
+        });
+      } catch (_) {}
+    </script>
+    <style>
+      /* Inline pre-bundle paint. The main CSS arrives via the JS module
+         graph (import './styles.css'), so without these rules the body
+         has no styling for the first ~50-300ms — and on systems with
+         a dark color-scheme preference the browser canvas paints black
+         until our stylesheet lands. Keyed off [data-theme] from the
+         inline script above. */
+      html, body { margin: 0; height: 100%; }
+      html { background: #212121; color-scheme: dark; }
+      html[data-theme='light'] { background: #f6f7fb; color-scheme: light; }
+      #app { width: 100%; height: 100%; }
+      .boot-splash {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        font-family: Inter, 'SF Pro Text', 'Segoe UI', system-ui, sans-serif;
+        background: #212121;
+      }
+      html[data-theme='light'] .boot-splash { background: #f6f7fb; }
+      .boot-splash-inner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.1rem;
+        opacity: 0;
+        animation: boot-fade 320ms ease-out 140ms forwards;
+      }
+      .boot-splash-mark {
+        font-size: 1.65rem;
+        font-weight: 600;
+        letter-spacing: -0.015em;
+        color: #ececec;
+      }
+      html[data-theme='light'] .boot-splash-mark { color: #0d0d0d; }
+      .boot-splash-sub {
+        font-size: 0.78rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        color: rgba(236, 236, 236, 0.55);
+      }
+      html[data-theme='light'] .boot-splash-sub { color: rgba(13, 13, 13, 0.5); }
+      .boot-splash-dots {
+        display: flex;
+        gap: 0.42rem;
+        margin-top: 0.15rem;
+      }
+      .boot-splash-dots span {
+        width: 6px;
+        height: 6px;
+        border-radius: 999px;
+        background: #10a37f;
+        animation: boot-pulse 1200ms ease-in-out infinite;
+      }
+      .boot-splash-dots span:nth-child(2) { animation-delay: 180ms; }
+      .boot-splash-dots span:nth-child(3) { animation-delay: 360ms; }
+      @keyframes boot-fade { to { opacity: 1; } }
+      @keyframes boot-pulse {
+        0%, 100% { opacity: 0.25; transform: translateY(0); }
+        50%      { opacity: 1;    transform: translateY(-2px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .boot-splash-inner { animation: none; opacity: 1; }
+        .boot-splash-dots span { animation: none; opacity: 0.6; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div class="boot-splash" aria-hidden="true">
+        <div class="boot-splash-inner">
+          <div class="boot-splash-mark">Planner</div>
+          <div class="boot-splash-sub">Loading your dashboard</div>
+          <div class="boot-splash-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

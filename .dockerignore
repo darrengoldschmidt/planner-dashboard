@@ -1,0 +1,9 @@
+node_modules
+server/node_modules
+dist
+server/dist
+server/data
+server/.env
+*.log
+.git
+.cursor

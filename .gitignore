@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+.firecrawl/
+
+# MCP config files carry bearer tokens verbatim — never commit them.
+# Each user copies the example and pastes their own pln_mcp_... key.
+.cursor/mcp.json
+.mcp.json
+
+# Planner server runtime data
+server/data/
+server/dist/
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets — server/.env holds the Google OAuth client secret.
+.env
+!.env.example
+
+
+.vercel

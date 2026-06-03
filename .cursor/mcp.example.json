@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "planner-dashboard": {
+      "url": "http://localhost:4317/mcp",
+      "headers": {
+        "Authorization": "Bearer <paste-your-token-here>"
+      }
+    }
+  }
+}

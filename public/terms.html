@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#212121" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)" />
+    <title>Terms of Service · Planner Dashboard</title>
+    <meta name="description" content="The terms you agree to when using Planner Dashboard." />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f7fb;
+        --fg: #0d0d0d;
+        --muted: rgba(13, 13, 13, 0.62);
+        --border: rgba(13, 13, 13, 0.08);
+        --card: #ffffff;
+        --accent: #10a37f;
+        --link: #0c7d61;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #212121;
+          --fg: #ececec;
+          --muted: rgba(236, 236, 236, 0.6);
+          --border: rgba(236, 236, 236, 0.1);
+          --card: #2a2a2a;
+          --link: #4cd6b1;
+        }
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; }
+      body {
+        background: var(--bg);
+        color: var(--fg);
+        font-family: Inter, 'SF Pro Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem 5rem;
+      }
+      header { margin-bottom: 2.5rem; }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.55rem;
+        text-decoration: none;
+        color: var(--fg);
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .brand-dot {
+        width: 9px; height: 9px; border-radius: 999px;
+        background: var(--accent);
+        display: inline-block;
+      }
+      h1 {
+        font-size: 1.95rem;
+        letter-spacing: -0.02em;
+        margin: 1.5rem 0 0.4rem;
+      }
+      .sub { color: var(--muted); font-size: 0.92rem; margin-bottom: 0; }
+      h2 {
+        font-size: 1.18rem;
+        letter-spacing: -0.01em;
+        margin: 2.2rem 0 0.6rem;
+      }
+      p, ul { font-size: 0.97rem; }
+      ul { padding-left: 1.25rem; }
+      li { margin: 0.25rem 0; }
+      a { color: var(--link); }
+      footer {
+        margin-top: 3rem;
+        padding-top: 1.25rem;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.85rem;
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+      footer a { color: var(--muted); text-decoration: none; }
+      footer a:hover { color: var(--fg); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/"><span class="brand-dot" aria-hidden="true"></span>Planner Dashboard</a>
+        <h1>Terms of Service</h1>
+        <p class="sub">Last updated: May 11, 2026</p>
+      </header>
+
+      <p>
+        These terms apply when you use Planner Dashboard ("the app"), operated by Darren Goldschmidt
+        as an individual. By creating an account or signing in, you agree to them.
+      </p>
+
+      <h2>What the app does</h2>
+      <p>
+        Planner Dashboard helps you organize tasks, projects, follow-ups, and email. It can
+        optionally connect to your Google account to read and manage Gmail, Calendar, and Contacts
+        on your behalf — only at your direction and only to power features inside the app. See the
+        <a href="/privacy">Privacy Policy</a> for details on data handling.
+      </p>
+
+      <h2>Your account</h2>
+      <ul>
+        <li>You're responsible for keeping your sign-in credentials secure.</li>
+        <li>One account per person. Don't share your login.</li>
+        <li>
+          You can disconnect Google at any time, and delete your account by emailing
+          <a href="mailto:darrengoldschmidt@gmail.com">darrengoldschmidt@gmail.com</a>.
+        </li>
+      </ul>
+
+      <h2>Acceptable use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Use the app to break the law or violate someone else's rights.</li>
+        <li>Reverse engineer, scrape, or attempt to disrupt the service.</li>
+        <li>Use the Google API integrations in ways that violate Google's own terms.</li>
+        <li>Resell or relabel the app as your own service.</li>
+      </ul>
+
+      <h2>Paid plans</h2>
+      <p>
+        Some features may be offered as a paid subscription via Stripe. Subscriptions renew until
+        cancelled. You can cancel any time; cancellation takes effect at the end of the current
+        billing period. Refunds are handled case-by-case — email the address above.
+      </p>
+
+      <h2>Service availability</h2>
+      <p>
+        The app is provided on a best-effort basis. There is no uptime guarantee, and features may
+        change, be added, or be removed over time. Where reasonable, advance notice will be given
+        for breaking changes that affect your data.
+      </p>
+
+      <h2>Disclaimers</h2>
+      <p>
+        The app is provided "as is" and "as available" without warranties of any kind, express or
+        implied, including merchantability, fitness for a particular purpose, and non-infringement.
+        Productivity advice, AI coaching, and support replies inside the app are informational only
+        and not professional medical, legal, financial, or mental-health advice.
+      </p>
+
+      <h2>Limitation of liability</h2>
+      <p>
+        To the maximum extent permitted by law, Planner Dashboard's operator is not liable for any
+        indirect, incidental, special, consequential, or punitive damages, or for loss of profits,
+        revenue, data, or goodwill arising out of your use of the app. The total liability for any
+        claim is limited to the amount you've paid to use the app in the 12 months preceding the
+        claim, or USD 50, whichever is greater.
+      </p>
+
+      <h2>Changes to these terms</h2>
+      <p>
+        These terms may change as the app evolves. The "Last updated" date at the top of the page
+        will move when they do. Material changes will be communicated by email to connected users
+        before they take effect.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Questions about these terms:
+        <a href="mailto:darrengoldschmidt@gmail.com">darrengoldschmidt@gmail.com</a>.
+      </p>
+
+      <footer>
+        <a href="/">← Back to the app</a>
+        <a href="/privacy">Privacy Policy</a>
+      </footer>
+    </div>
+  </body>
+</html>

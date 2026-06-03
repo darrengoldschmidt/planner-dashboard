@@ -1,0 +1,6 @@
+---
+description: Project context for the Planner dashboard
+alwaysApply: true
+---
+
+See [AGENTS.md](../../AGENTS.md) at the project root for architecture notes, conventions, and cross-cutting edit checklists. Read it before changing shared types, styles, or server/MCP surfaces.

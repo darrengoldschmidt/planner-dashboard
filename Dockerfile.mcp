@@ -1,0 +1,33 @@
+# Planner MCP shim image. Builds the Fastify + MCP server (and the same REST
+# routes used by the local-mode web UI) from source and runs it. The web app
+# itself is served separately (Vercel/Netlify/Cloudflare Pages); this image is
+# only the API + MCP HTTP transport.
+
+FROM node:22-bookworm-slim AS build
+WORKDIR /app
+
+COPY package.json package-lock.json ./
+COPY server/package.json server/package-lock.json* ./server/
+RUN npm install --no-audit --no-fund \
+ && npm --prefix server install --no-audit --no-fund
+
+COPY tsconfig.json vite.config.ts* postcss.config.cjs* tailwind.config.cjs* ./
+COPY server ./server
+RUN npm --prefix server run build
+
+FROM node:22-bookworm-slim AS runtime
+WORKDIR /app
+
+ENV NODE_ENV=production \
+    HOST=0.0.0.0 \
+    PORT=4317 \
+    DATA_DIR=/data
+
+COPY --from=build /app/server/package.json /app/server/package-lock.json* ./server/
+RUN npm --prefix server install --omit=dev --no-audit --no-fund
+
+COPY --from=build /app/server/dist ./server/dist
+
+VOLUME ["/data"]
+EXPOSE 4317
+CMD ["node", "server/dist/index.js"]

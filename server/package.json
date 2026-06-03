@@ -1,0 +1,36 @@
+{
+  "name": "planner-server",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json && node scripts/copy-runtime-assets.mjs",
+    "test": "node --import tsx --test --test-timeout=120000 src/mcp/mcp.smoke.test.ts",
+    "mcp:stdio": "tsx src/mcp/stdio.ts",
+    "rotate-token": "tsx src/scripts/rotate-token.ts",
+    "parity-check": "tsx src/scripts/parity-check.ts",
+    "cloud:bootstrap": "tsx src/scripts/cloud-bootstrap.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@fastify/cors": "^10.0.1",
+    "@fastify/rate-limit": "^10.2.1",
+    "@modelcontextprotocol/sdk": "^1.18.1",
+    "@supabase/supabase-js": "^2.105.3",
+    "@types/pg": "^8.20.0",
+    "better-sqlite3": "^11.10.0",
+    "dotenv": "^17.4.2",
+    "fastify": "^5.1.0",
+    "pg": "^8.20.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.11",
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.3"
+  }
+}

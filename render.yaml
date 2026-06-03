@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: planner-mcp
+    runtime: docker
+    dockerfilePath: ./Dockerfile.mcp
+    plan: starter
+    healthCheckPath: /api/healthz
+    autoDeploy: true
+    disk:
+      name: planner-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 4317
+      - key: DATA_DIR
+        value: /data
+      - key: PLANNER_TOKEN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
